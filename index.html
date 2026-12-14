@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#ffd8e7">
+<title>Happy Birthday Hải Yến 💗</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Nunito:wght@400;600;700;800&display=swap');
+:root{--pink:#ff8fb8;--deep:#d94d83;--pale:#fff1f6;--ink:#8f4566}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:'Nunito',sans-serif;color:var(--ink);background:linear-gradient(135deg,#fff5f8,#ffe0ec 48%,#f9e5ff);overflow-x:hidden}
+button{font:inherit;cursor:pointer}
+.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:36px 18px;position:relative;isolation:isolate;overflow:hidden}
+.hero:before,.hero:after{content:"";position:absolute;width:340px;height:340px;border-radius:50%;filter:blur(3px);z-index:-1;opacity:.45}
+.hero:before{background:#ffb7d1;top:-130px;left:-110px}
+.hero:after{background:#e6c3ff;right:-130px;bottom:-120px}
+.sparkle{position:absolute;animation:twinkle 2s ease-in-out infinite alternate;color:#fff;font-size:25px}
+.s1{top:15%;left:13%}.s2{top:25%;right:14%;animation-delay:.7s}.s3{bottom:18%;left:20%;animation-delay:1.2s}
+@keyframes twinkle{to{transform:scale(1.7) rotate(35deg);opacity:.35}}
+.eyebrow{letter-spacing:4px;text-transform:uppercase;font-size:.75rem;font-weight:800;color:#c66b91}
+h1{font-family:'Great Vibes',cursive;font-size:clamp(4.2rem,13vw,8rem);line-height:1;margin:15px 0;color:#d94d83;text-shadow:0 5px 0 #fff,0 12px 30px #e98caf55}
+.hero p{font-size:clamp(1rem,3vw,1.25rem);max-width:600px;line-height:1.8;margin:0 auto 24px}
+.primary{border:0;border-radius:999px;padding:14px 25px;background:linear-gradient(100deg,#ff82ae,#d98bdf);color:white;font-weight:800;box-shadow:0 10px 25px #d96b9c55;transition:.2s}
+.primary:hover{transform:translateY(-3px);box-shadow:0 14px 28px #d96b9c66}
+.bounce{font-size:clamp(4rem,12vw,7rem);display:block;animation:bob 2s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-12px) rotate(3deg)}}
+.section{padding:75px 18px;text-align:center}
+.section h2{font-family:'Great Vibes',cursive;font-size:clamp(3rem,8vw,5rem);font-weight:400;color:#d94d83;margin:0 0 12px}
+.sub{max-width:650px;margin:0 auto 30px;line-height:1.8}
+.card{max-width:900px;margin:auto;background:#ffffffb8;border:1px solid #fff;border-radius:30px;padding:clamp(20px,4vw,38px);box-shadow:0 18px 50px #b85d8620;backdrop-filter:blur(10px)}
+.cake{font-size:clamp(6rem,17vw,10rem);filter:drop-shadow(0 12px 12px #d46c8a33);animation:bob 3s infinite}
+.candle-note{font-weight:700;margin:8px 0 20px}
+.photo-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;max-width:900px;margin:auto}
+.polaroid{background:white;padding:12px 12px 18px;box-shadow:0 10px 25px #a64b7325;transform:rotate(var(--r));transition:.25s}
+.polaroid:hover{transform:rotate(0) translateY(-7px) scale(1.03)}
+.polaroid img{width:100%;height:230px;object-fit:cover;background:linear-gradient(135deg,#ffd4e4,#f4d8ff);display:block}
+.polaroid span{display:block;font-family:'Great Vibes',cursive;font-size:1.8rem;padding-top:8px;color:#bd5b85}
+.placeholder{height:230px;display:grid;place-items:center;background:linear-gradient(135deg,#ffd5e5,#f4d8ff);font-size:3rem}
+.letter{max-width:700px;margin:auto;text-align:left;background:#fffafc;border:2px dashed #f2a9c5;border-radius:22px;padding:clamp(22px,5vw,42px);line-height:1.9;position:relative}
+.letter:before{content:"💌";font-size:2.5rem;position:absolute;right:22px;top:-25px}
+.letter strong{color:#d94d83}
+.footer{padding:35px 15px 55px;text-align:center;color:#bd7191}
+.music{position:fixed;right:16px;bottom:16px;z-index:10;border:0;border-radius:50px;background:#fff;color:#c34e80;padding:12px 17px;box-shadow:0 6px 20px #9d456533;font-weight:800}
+.heart{position:fixed;bottom:-35px;z-index:5;pointer-events:none;animation:rise linear forwards}
+@keyframes rise{to{transform:translateY(-110vh) rotate(35deg);opacity:0}}
+.petal{position:fixed;top:-30px;z-index:4;pointer-events:none;animation:fall linear forwards}
+@keyframes fall{to{transform:translate(80px,110vh) rotate(600deg);opacity:.2}}
+.confetti{position:fixed;top:-20px;z-index:20;pointer-events:none;animation:fall linear forwards}
+@media(max-width:650px){.photo-grid{grid-template-columns:1fr;max-width:330px}.polaroid img,.placeholder{height:260px}.section{padding:58px 16px}}
+
+/* ===== NANG CAP: phong bi, dem nguoc, slideshow, phao hoa ===== */
+.envelope-wrap{max-width:650px;margin:25px auto 0}
+.envelope{position:relative;width:min(100%,360px);height:220px;margin:25px auto 18px;cursor:pointer;perspective:900px}
+.env-back{position:absolute;inset:0;background:#f7a9c7;border-radius:14px;box-shadow:0 12px 28px #b85d8630}
+.env-front{position:absolute;inset:0;background:linear-gradient(145deg,#ffd1e2,#f7a4c4);clip-path:polygon(0 0,50% 58%,100% 0,100% 100%,0 100%);border-radius:14px}
+.env-flap{position:absolute;inset:0;background:#ffe3ed;clip-path:polygon(0 0,100% 0,50% 62%);transform-origin:top;transition:transform .7s;z-index:3;filter:drop-shadow(0 3px 2px #b85d8630)}
+.envelope.open .env-flap{transform:rotateX(180deg)}
+.env-seal{position:absolute;z-index:4;left:50%;top:53%;transform:translate(-50%,-50%);font-size:2.4rem;transition:.3s}
+.envelope.open .env-seal{opacity:0}
+.env-paper{position:absolute;left:7%;right:7%;bottom:8px;height:175px;background:#fffafd;border-radius:12px;padding:20px 15px;display:grid;place-items:center;font-family:'Great Vibes',cursive;font-size:2rem;color:#d94d83;transition:transform .7s;z-index:2;box-shadow:0 4px 14px #a64b7320}
+.envelope.open .env-paper{transform:translateY(-105px)}
+.envelope-hint{font-weight:800;color:#bd7191}
+.secret-letter{display:none;max-width:650px;margin:20px auto 0;text-align:left;background:#fffafd;border:1px solid #f5bfd3;border-radius:20px;padding:24px;line-height:1.9;box-shadow:0 12px 30px #b85d8620}
+.secret-letter.show{display:block;animation:popin .5s ease}
+@keyframes popin{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.countdown-box{max-width:650px;margin:auto;background:#ffffffbb;border:1px solid white;border-radius:26px;padding:25px;box-shadow:0 15px 40px #b85d861c}
+.countdown-box input{padding:12px;border:1px solid #efb4cb;border-radius:12px;color:#8f4566;background:white;font:inherit;max-width:100%}
+.timer{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:22px auto 8px}
+.time-unit{background:#fff0f6;border-radius:16px;padding:15px 5px}
+.time-unit b{display:block;font-size:clamp(1.5rem,5vw,2.4rem);color:#d94d83}
+.time-unit span{font-size:.8rem;font-weight:800}
+.slideshow{max-width:650px;margin:25px auto;background:#fff;padding:14px 14px 20px;border-radius:20px;box-shadow:0 12px 35px #a64b7325}
+.slide-frame{height:clamp(220px,55vw,420px);background:linear-gradient(135deg,#ffd5e5,#f4d8ff);border-radius:12px;overflow:hidden;display:grid;place-items:center}
+.slide-frame img{width:100%;height:100%;object-fit:contain}
+.slide-caption{font-family:'Great Vibes',cursive;font-size:2rem;color:#bd5b85;padding:10px}
+.slide-controls{display:flex;align-items:center;justify-content:center;gap:12px}
+.slide-controls button{border:0;border-radius:50%;width:40px;height:40px;background:#ffe5ef;color:#c34e80;font-size:1.2rem}
+.dots{display:flex;justify-content:center;gap:7px;margin-top:10px}
+.dot{width:8px;height:8px;border-radius:50%;background:#f2bfd2}
+.dot.active{background:#d94d83;transform:scale(1.3)}
+.click-hint{font-size:.9rem;color:#bd7191;margin-top:12px}
+.burst{position:fixed;z-index:30;pointer-events:none;font-size:20px;animation:burst 850ms ease-out forwards}
+@keyframes burst{0%{opacity:1;transform:translate(0,0) scale(.5)}100%{opacity:0;transform:translate(var(--dx),var(--dy)) scale(1.3) rotate(35deg)}}
+@media(max-width:500px){.timer{gap:6px}.time-unit{padding:12px 2px}.time-unit span{font-size:.7rem}}
+
+</style>
+</head>
+<body>
+<section class="hero" id="top">
+  <span class="sparkle s1">✦</span><span class="sparkle s2">✧</span><span class="sparkle s3">✦</span>
+  <div>
+    <div class="eyebrow">A little celebration for someone special</div>
+    <span class="bounce">🎀🎂</span>
+    <h1>Happy Birthday<br>Hải Yến</h1>
+    <p>Hôm nay là ngày thật đặc biệt — ngày một cô gái đáng yêu xuất hiện và làm thế giới này thêm rực rỡ. 💗</p>
+    <button class="primary" onclick="document.getElementById('surprise').scrollIntoView({behavior:'smooth'})">Khám phá món quà nhỏ ✨</button>
+  </div>
+</section>
+
+
+<section class="section" id="countdown">
+  <h2>Counting the magic</h2>
+  <p class="sub">Chọn ngày sinh nhật của Hải Yến để đếm ngược đến ngày đặc biệt tiếp theo. Ngày này được lưu trong lần mở trang hiện tại.</p>
+  <div class="countdown-box">
+    <label for="birthdayDate"><strong>Ngày sinh nhật của Hải Yến:</strong></label><br><br>
+    <input type="date" id="birthdayDate">
+    <div class="timer" aria-live="polite">
+      <div class="time-unit"><b id="cdDays">--</b><span>NGÀY</span></div>
+      <div class="time-unit"><b id="cdHours">--</b><span>GIỜ</span></div>
+      <div class="time-unit"><b id="cdMinutes">--</b><span>PHÚT</span></div>
+      <div class="time-unit"><b id="cdSeconds">--</b><span>GIÂY</span></div>
+    </div>
+    <div id="countdownMessage" class="candle-note">Hãy chọn ngày để bắt đầu đếm ngược nhé! 💗</div>
+  </div>
+</section>
+
+<section class="section" id="surprise">
+  <h2>Make a wish!</h2>
+  <p class="sub">Một chiếc bánh ngọt ngào dành riêng cho Hải Yến. Hãy nhấn nút để thắp sáng điều ước nhé!</p>
+  <div class="card">
+    <div class="cake" id="cake">🎂</div>
+    <div class="candle-note" id="candleText">Nến đang chờ Hải Yến ước điều ước của mình…</div>
+    <button class="primary" id="wishBtn" onclick="makeWish()">Thắp nến & tung pháo hoa 🎉</button>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Little memories</h2>
+  <p class="sub">Những khoảnh khắc xinh xắn của Hải Yến. Bạn có thể thay các ảnh mẫu bằng ảnh thật của mình.</p>
+  <div class="photo-grid">
+    <div class="polaroid" style="--r:-3deg">
+      <img src="images/hai-yen-1.jpg" alt="Ảnh Hải Yến 1" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+      <div class="placeholder" style="display:none">📷💗</div><span>So lovely</span>
+    </div>
+    <div class="polaroid" style="--r:2deg">
+      <img src="images/hai-yen-2.jpg" alt="Ảnh Hải Yến 2" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+      <div class="placeholder" style="display:none">🌷✨</div><span>Sweet moments</span>
+    </div>
+    <div class="polaroid" style="--r:-2deg">
+      <img src="images/hai-yen-3.jpg" alt="Ảnh Hải Yến 3" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+      <div class="placeholder" style="display:none">🦋🎀</div><span>Beautiful day</span>
+    </div>
+  </div>
+</section>
+
+
+<section class="section">
+  <h2>Our little photo show</h2>
+  <p class="sub">Ba khoảnh khắc đáng yêu sẽ tự động chuyển ảnh. Hãy thay ảnh mẫu bằng ảnh của Hải Yến trong thư mục images.</p>
+  <div class="slideshow">
+    <div class="slide-frame">
+      <img id="slideImage" src="images/hai-yen-1.jpg" alt="Kỷ niệm của Hải Yến">
+    </div>
+    <div class="slide-caption" id="slideCaption">A lovely memory 💗</div>
+    <div class="slide-controls">
+      <button type="button" onclick="changeSlide(-1)" aria-label="Ảnh trước">‹</button>
+      <button type="button" id="slidePlay" onclick="toggleSlides()" aria-label="Tạm dừng hoặc chạy slideshow">Ⅱ</button>
+      <button type="button" onclick="changeSlide(1)" aria-label="Ảnh tiếp theo">›</button>
+    </div>
+    <div class="dots" id="slideDots"></div>
+  </div>
+</section>
+
+<section class="section">
+  <h2>A little note for you</h2>
+  <div class="letter">
+    <strong>Gửi Hải Yến,</strong><br>
+    Chúc Hải Yến có một sinh nhật thật vui vẻ và ngập tràn yêu thương. Mong tuổi mới sẽ mang đến thật nhiều tiếng cười, những trải nghiệm đáng nhớ, sức khỏe, may mắn và thật nhiều điều như ý.<br>
+    Hãy luôn tự tin, rạng rỡ và giữ nụ cười thật xinh nhé! Chúc mọi ước mơ của Hải Yến từng bước trở thành hiện thực. 💕<br><br>
+    <strong>Happy Birthday! 🎂🌸</strong>
+  </div>
+</section>
+
+
+<section class="section" id="secret">
+  <h2>A secret for you</h2>
+  <p class="sub">Có một lời nhắn nhỏ đang chờ Hải Yến. Hãy chạm vào phong bì để mở nhé!</p>
+  <div class="envelope-wrap">
+    <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Mở phong bì" onclick="openEnvelope()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openEnvelope();}">
+      <div class="env-back"></div>
+      <div class="env-paper">For Hải Yến 💌</div>
+      <div class="env-flap"></div>
+      <div class="env-front"></div>
+      <div class="env-seal">💗</div>
+    </div>
+    <div class="envelope-hint" id="envelopeHint">Chạm vào phong bì để mở thư</div>
+    <div class="secret-letter" id="secretLetter">
+      <strong>Gửi Hải Yến,</strong><br>
+      Mong rằng hôm nay và mọi ngày sau này đều dịu dàng với cậu. Chúc cậu luôn có thật nhiều lý do để mỉm cười, gặp những điều tử tế và giữ mãi sự rạng rỡ của riêng mình. Chúc mừng sinh nhật! 🌷💗
+    </div>
+  </div>
+</section>
+
+<div class="footer">Made with 💗 for Hải Yến · Happy Birthday!</div>
+<button class="music" id="musicBtn" onclick="toggleMusic()">♫ Bật nhạc</button>
+<audio id="music" loop preload="none">
+  <source src="birthday.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+const emojis = ["💗","💕","💖","💘","🌸","✨"];
+function floatThing(){
+  const el=document.createElement("span");
+  el.className="heart";
+  el.textContent=emojis[Math.floor(Math.random()*emojis.length)];
+  el.style.left=Math.random()*100+"vw";
+  el.style.fontSize=(16+Math.random()*24)+"px";
+  el.style.animationDuration=(5+Math.random()*5)+"s";
+  document.body.appendChild(el);
+  setTimeout(()=>el.remove(),10000);
+}
+function petal(){
+  const el=document.createElement("span");
+  el.className="petal";el.textContent=["🌸","🌷","✿"][Math.floor(Math.random()*3)];
+  el.style.left=Math.random()*100+"vw";
+  el.style.fontSize=(14+Math.random()*16)+"px";
+  el.style.animationDuration=(7+Math.random()*5)+"s";
+  document.body.appendChild(el);setTimeout(()=>el.remove(),13000);
+}
+setInterval(floatThing,650);setInterval(petal,1400);
+
+function makeWish(){
+  document.getElementById("cake").textContent="🕯️🎂🕯️";
+  document.getElementById("candleText").textContent="Điều ước đã được gửi đến vũ trụ! Chúc Hải Yến luôn hạnh phúc! 💗";
+  document.getElementById("wishBtn").textContent="Điều ước thành hiện thực nhé! ✨";
+  for(let i=0;i<100;i++){
+    const el=document.createElement("span");el.className="confetti";
+    el.textContent=["💖","✨","🎉","🌸","💕"][Math.floor(Math.random()*5)];
+    el.style.left=Math.random()*100+"vw";
+    el.style.animationDuration=(2+Math.random()*3)+"s";
+    el.style.fontSize=(15+Math.random()*20)+"px";
+    document.body.appendChild(el);setTimeout(()=>el.remove(),5500);
+  }
+}
+async function toggleMusic(){
+  const a=document.getElementById("music"),b=document.getElementById("musicBtn");
+  if(a.paused){try{await a.play();b.textContent="♫ Tắt nhạc";}catch(e){alert("Hãy thêm file birthday.mp3 vào cùng thư mục với website nhé!");}}
+  else{a.pause();b.textContent="♫ Bật nhạc";}
+}
+
+// Dem nguoc: chon ngay sinh nhat, tu tinh lan tiep theo.
+const birthdayInput = document.getElementById("birthdayDate");
+let countdownInterval = null;
+birthdayInput.addEventListener("change", startCountdown);
+function startCountdown(){
+  if(!birthdayInput.value) return;
+  if(countdownInterval) clearInterval(countdownInterval);
+  function updateCountdown(){
+    const parts = birthdayInput.value.split("-");
+    const now = new Date();
+    let target = new Date(now.getFullYear(), Number(parts[1])-1, Number(parts[2]), 0,0,0);
+    if(target <= now) target = new Date(now.getFullYear()+1, Number(parts[1])-1, Number(parts[2]), 0,0,0);
+    let diff = Math.max(0, target-now);
+    const days = Math.floor(diff/86400000); diff%=86400000;
+    const hours = Math.floor(diff/3600000); diff%=3600000;
+    const minutes = Math.floor(diff/60000); diff%=60000;
+    const seconds = Math.floor(diff/1000);
+    document.getElementById("cdDays").textContent=days;
+    document.getElementById("cdHours").textContent=String(hours).padStart(2,"0");
+    document.getElementById("cdMinutes").textContent=String(minutes).padStart(2,"0");
+    document.getElementById("cdSeconds").textContent=String(seconds).padStart(2,"0");
+    document.getElementById("countdownMessage").textContent="Đang đếm ngược đến sinh nhật tiếp theo của Hải Yến! 🎀";
+  }
+  updateCountdown(); countdownInterval=setInterval(updateCountdown,1000);
+}
+
+// Phong bi mo loi nhan.
+function openEnvelope(){
+  document.getElementById("envelope").classList.add("open");
+  document.getElementById("secretLetter").classList.add("show");
+  document.getElementById("envelopeHint").textContent="Một lời nhắn nhỏ dành riêng cho Hải Yến 💗";
+}
+
+// Album anh tu chuyen.
+const slides=[
+  {src:"images/hai-yen-1.jpg",caption:"A lovely memory 💗"},
+  {src:"images/hai-yen-2.jpg",caption:"Sweet moments 🌷"},
+  {src:"images/hai-yen-3.jpg",caption:"Always shine ✨"}
+];
+let slideIndex=0, slideTimer=null, slidesRunning=true;
+function renderSlide(){
+  const img=document.getElementById("slideImage");
+  img.src=slides[slideIndex].src;
+  img.alt=slides[slideIndex].caption;
+  document.getElementById("slideCaption").textContent=slides[slideIndex].caption;
+  document.getElementById("slideDots").innerHTML=slides.map((s,i)=>'<span class="dot '+(i===slideIndex?'active':'')+'"></span>').join("");
+}
+function changeSlide(step){slideIndex=(slideIndex+step+slides.length)%slides.length;renderSlide();}
+function toggleSlides(){
+  const btn=document.getElementById("slidePlay");
+  if(slidesRunning){clearInterval(slideTimer);slidesRunning=false;btn.textContent="▶";}
+  else{slideTimer=setInterval(()=>changeSlide(1),3000);slidesRunning=true;btn.textContent="Ⅱ";}
+}
+renderSlide();slideTimer=setInterval(()=>changeSlide(1),3000);
+
+// Phao hoa nho tai vi tri cham/nhan chuot.
+document.addEventListener("pointerdown",function(e){
+  if(e.target.closest("button,a,input,.envelope")) return;
+  const symbols=["✨","💖","🌸","⭐","💕","🎉"];
+  for(let i=0;i<9;i++){
+    const p=document.createElement("span");
+    p.className="burst";p.textContent=symbols[Math.floor(Math.random()*symbols.length)];
+    p.style.left=e.clientX+"px";p.style.top=e.clientY+"px";
+    p.style.setProperty("--dx",(Math.random()*180-90)+"px");
+    p.style.setProperty("--dy",(Math.random()*180-90)+"px");
+    document.body.appendChild(p);setTimeout(()=>p.remove(),900);
+  }
+});
+
+</script>
+</body>
+</html>
